@@ -1,3 +1,3 @@
-[[images/avi-goto-char]]
+[[images/avi-goto-char.png]]
 
 Using Emacs 24 leuven theme.
